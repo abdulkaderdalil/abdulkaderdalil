@@ -1,4 +1,4 @@
-## Hi, I'm Abdulkader Dalil 👋
+## Hi, I'm Abdulkader Dalil 
 
 Software Engineer based in Idlib, Syria, studying at Al-Shamal Private University.
 I build modern web applications with JavaScript, React and Next.js.
